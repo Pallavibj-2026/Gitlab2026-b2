@@ -2,3 +2,4 @@ hello
 stay happy
 be calm
 be kind
+enjoy
