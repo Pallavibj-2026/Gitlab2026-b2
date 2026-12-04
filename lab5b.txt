@@ -1,2 +1,3 @@
 main()
 Printf("Hiiiiiii");
+Scanf("%c");
